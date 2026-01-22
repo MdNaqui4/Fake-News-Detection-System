@@ -1,0 +1,66 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ======================
+# Virtual Environments
+# ======================
+venv/
+.env/
+.env.local
+.env.*.local
+
+# ======================
+# ML / Data files
+# ======================
+*.pkl
+*.joblib
+models/
+data/
+datasets/
+
+# ======================
+# FastAPI / Uvicorn
+# ======================
+*.log
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ======================
+# macOS
+# ======================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ======================
+# Node / Frontend (if any)
+# ======================
+node_modules/
+dist/
+build/
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Misc
+# ======================
+*.swp
+*.tmp
